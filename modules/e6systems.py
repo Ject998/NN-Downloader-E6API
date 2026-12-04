@@ -23,7 +23,7 @@ class E6System:
             page = 1
             
             while True:
-                URL = f"https://{site}.net/posts.json?tags={user_tags}&limit=320&page={page}"
+                URL = f"https://{site}.net/posts.json?v1=true&tags={user_tags}&limit=320&page={page}"
                 proxy = random.choice(proxy_list) if user_proxies else None
                 raw_req = requests.get(URL, headers=header, proxies=proxy, auth=HTTPBasicAuth(api_user, api_key))
                 req = raw_req.json()
