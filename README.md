@@ -1,5 +1,7 @@
 # NN-Downloader
 
+****This incorporates a temporary fix for E621 that should work until May 2027. You can run this as a script or compile the program yourself****
+
 Welcome to the successor of the [multporn image downloader v1][2] & [v2][1] and most downloaders out there regarding "NSFW" material. The NN-Downloader or Naughty-Naughty-Downloader (yes very creative I know) supports multiple sites with their official API (if available), and proxies and it's also portable.
 
 ### Preview
